@@ -1,3 +1,8 @@
+### ARCHIVED
+*The notebook moved to a new location:* https://github.com/copernicus-land/CLCplusBackbone_landscapefragm 
+</br>***This repository is archived and no longer maintained.***
+### -----
+
 # Landscape Fragmentation with CLCplus Backbone
 
 Jupyter notebook exploring landscape fragmentation and land-use pressures around Polish national parks using the [Copernicus CLCplus Backbone 2023](https://land.copernicus.eu/en/products/clc-backbone) land cover dataset.
